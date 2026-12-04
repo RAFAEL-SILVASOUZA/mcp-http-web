@@ -1,0 +1,11 @@
+services:
+  mcp-http-web-basic:
+    build: .
+    image: mcp-http-web-basic:latest
+    container_name: mcp-http-web-basic
+    # Sobe junto com o Docker (e com o host, quando o daemon inicializa)
+    restart: unless-stopped
+    ports:
+      - "3004:3004"
+    env_file:
+      - .env

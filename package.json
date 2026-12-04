@@ -1,0 +1,28 @@
+{
+  "name": "mcp-http-web-basic",
+  "version": "1.0.0",
+  "description": "MCP Streamable HTTP server with web tools only (websearch + scrape_url)",
+  "type": "module",
+  "bin": {
+    "mcp-http-web-basic": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.6",
+    "express": "^4.21.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.19.17",
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
